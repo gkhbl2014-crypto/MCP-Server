@@ -16,4 +16,9 @@ public class ChatController {
     {
         return chatService.chat(message);
     }
+
+    @PostMapping("/plan")
+    public String plan(@RequestParam("hours") String hours){
+        return chatService.planDay(hours);
+    }
 }
